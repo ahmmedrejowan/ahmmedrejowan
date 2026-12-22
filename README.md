@@ -1,29 +1,36 @@
-``` Kotlin
+```kotlin
 package com.rejowan
 
-class Rejowan {
+object Rejowan {
+    val name = "K M Rejowan Ahmmed"
+    val role = "Senior Software Engineer, Android Lead"
+    val location = "Dhaka, Bangladesh"
+    val androidSince = 2018          // 5+ years full-time, 10M+ users across my apps
 
-    fun Details() {
-        val name = "K M Rejowan Ahmmed"
-        val occupation = "Android Developer"
-        val address = "Dhaka, Bangladesh"
-        val experiences = "5 years +"
-    }
+    val stack = listOf(
+        "Kotlin", "Jetpack Compose", "Compose Multiplatform", "Java",
+        "Coroutines + Flow", "MVVM / Clean Architecture", "Hilt", "Koin",
+        "Room", "Retrofit", "Ktor", "Flutter", "TypeScript",
+    )
 
-    fun TechStacks() {
-        listOf("Android SDK", "Java",
-            "Java", "Kotlin",
-            "Jetpack Compose", "XML",
-            "MVVM", "MVP",
-            "RESTful API", "JSON",
-            "Retrofit", "OkHttp", "Volley",
-            "Coroutines", "Multi-threading",
-            "Room", "SQLite",
-            "Firebase", "Play Service", "Appwrite")
-    }
+    val site = "https://rejowan.com"
 }
 ```
-<br>
 
-<p align="center"> <a href="https://www.linkedin.com/in/ahmmedrejowan/"><img src="https://img.shields.io/badge/LinkedIn-%20-grey?style=flat&logo=linkedin&logoColor=white&labelColor=0077B5" /> </a> <a href="https://twitter.com/ahmmedrejowan"> <img src="https://img.shields.io/badge/Twitter-%20-grey?style=flat&logo=twitter&logoColor=white&labelColor=1DA1F2" /> </a> <a href="https://dev.to/ahmmedrejowan">  <img src="https://img.shields.io/badge/Dev-%20-grey?style=flat&logo=dev-dot-to&logoColor=white&labelColor=0A0A0A" /> </a>  <a href="https://stackoverflow.com/users/9932194/k-m-rejowan-ahmmed"> <img src="https://img.shields.io/badge/Stack_Overflow-%20-grey?style=flat&logo=stack-overflow&logoColor=white&labelColor=FE7A16" /> </a> <a href="https://www.facebook.com/ahmmedrejowan/"> <img src="https://img.shields.io/badge/Facebook-%20-grey?style=flat&logo=facebook&logoColor=white&labelColor=1877F2" /> </a>  <a href="mailto:kmrejowan@gmail.com">  <img src="https://img.shields.io/badge/Gmail-%20-grey?style=flat&logo=Gmail&logoColor=white&labelColor=D14836" /> </p>
+### Open source
 
+| Project | What it is |
+| --- | --- |
+| [PDF Reader Pro](https://rejowan.com/projects/apps/pdf) | A modern PDF reader for Android |
+| [Country Code Picker Compose](https://rejowan.com/projects/libraries/ccpc) | Country code picker library for Jetpack Compose |
+| [Onboarding Screens](https://rejowan.com/projects/apps/onboarding) | 32 onboarding screen designs in Jetpack Compose |
+| [Device Info](https://rejowan.com/projects/apps/device-info) | Hardware, sensor and software details for Android |
+| [Rotary Knob](https://rejowan.com/projects/libraries/rotary-knob) | A rotary knob view for Android |
+| [Chargify](https://rejowan.com/projects/apps/chargify) | Battery monitor and charging manager |
+| [Tessera](https://rejowan.com/projects/products/tessera) | Desktop library for game assets, with license tracking |
+
+Everything else, apps and libraries: [rejowan.com/projects](https://rejowan.com/projects)
+
+### Elsewhere
+
+[Website](https://rejowan.com) · [CV](https://rejowan.com/cv) · [Blog](https://rejowan.com/blog) · [LinkedIn](https://www.linkedin.com/in/ahmmedrejowan/) · [YouTube](https://youtube.com/@TranquillyCoding) · [Stack Overflow](https://stackoverflow.com/users/9932194/k-m-rejowan-ahmmed) · hello@rejowan.com
